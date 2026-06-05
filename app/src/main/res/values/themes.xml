@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SanbaoAccounting" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#4A90D9</item>
+        <item name="colorPrimaryDark">#357ABD</item>
+        <item name="colorAccent">#4A90D9</item>
+        <item name="android:statusBarColor">#357ABD</item>
+        <item name="android:windowBackground">#FFF5F7FA</item>
+    </style>
+</resources>
